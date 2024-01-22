@@ -18,9 +18,9 @@ We covered the following topics at a very high level in this course:
 * 9/4/2022 Lab#0 In this lab I connected to a cyber.local system remotely.
 * 9/8/2022 Lab#1 In this lab I answered a few questions about different data types like ASCII and EBCIDEC. I also had to convert between plain text and decimal notation of each system.
 * 9/10/2022 Today I made a GitHub account as well as this wiki! (On a different repo) 
-* 9/10/2022 Week 2 Reading
-* 9/15/2022 Week 3 Reading
-* 9/22/2022 Week 4 Reading
-* 9/28/2022 Week 5 Reading
-* 10/8/2022 Lab 5 PC Parts List
-* 10/8/2022 Week 6 Reading
+* 9/10/2022 [[Week 2 Reading]]
+* 9/15/2022 [[Week 3 Reading]]
+* 9/22/2022 [[Week 4 Reading]]
+* 9/28/2022 [[Week 5 Reading]]
+* 10/8/2022 [[Lab 5 PC Parts List]]
+* 10/8/2022 [[Week 6 Reading]]
